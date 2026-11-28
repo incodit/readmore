@@ -1,6 +1,6 @@
 {
   "name": "@incodit/readmore",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "A lightweight jQuery plugin for expanding and collapsing long content.",
   "author": {
     "name": "Incodit LLC",
@@ -30,8 +30,16 @@
     "url": "git://github.com/incodit/readmore.git"
   },
   "devDependencies": {
-    "jquery": "^3.6.3",
-    "laravel-mix": "^6.0.49"
+    "jquery": "^4.1.0",
+    "vite": "^8.4.0"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "scripts": {
+    "build": "yarn build:plugin && yarn build:demo",
+    "build:plugin": "vite build --mode plugin",
+    "build:demo": "vite build --mode demo"
+  },
+  "peerDependencies": {
+    "jquery": ">=3.0.0"
+  }
 }

@@ -1,5 +1,6 @@
-window.$ = window.jQuery = require("jquery");
-require("./index");
+import "./demo-globals.js"; // must stay first: defines window.jQuery
+import "./index.js";
+
 $(function () {
   $(".item").readMore({
     moreLabel: "... Read more",

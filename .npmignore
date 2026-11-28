@@ -2,10 +2,10 @@
 .gitignore
 demo
 demo.js
+demo-globals.js
 docker-compose.yml
 index.js
-mix-manifest.json
 node_modules
-webpack.mix.js
+vite.config.mjs
 yarn.lock
 .idea
