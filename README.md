@@ -6,6 +6,10 @@ You can install and configure readMore plugin using this command:
 npm install @incodit/readmore
 ```
 
+## Requirements
+
+jQuery 3.0 or later (tested with 3.6 and 4.1). jQuery is a peer dependency, so install it alongside the plugin and make sure it is available as the global `jQuery` before the plugin loads.
+
 ## Usage
 
 ```html
